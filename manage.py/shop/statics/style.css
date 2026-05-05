@@ -1,0 +1,19 @@
+STATIC_URL = '/static/'
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
+/* Hero section using a background image from the static folder */
+.hero-banner {
+    background-image: url('../images/hero.jpg');
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    transition: transform 0.3s;
+}
